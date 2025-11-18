@@ -1,0 +1,2665 @@
+{
+  "users": {
+    "1439364847602110788": {
+      "1310194850754330686": {
+        "userId": "1310194850754330686",
+        "guildId": "1439364847602110788",
+        "balance": 10970936,
+        "boost": 2,
+        "inventory": [
+          "custom role",
+          "custom role",
+          "🌟 \"VIP role\""
+        ],
+        "messageCount": 20,
+        "purchasedItems": [],
+        "chatsCompleted": 2,
+        "totalChatTime": 68,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1227329390187122808": {
+        "userId": "1227329390187122808",
+        "guildId": "1439364847602110788",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1344361128901214322": {
+        "userId": "1344361128901214322",
+        "guildId": "1439364847602110788",
+        "balance": 1263,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1395051069540663347": {
+        "userId": "1395051069540663347",
+        "guildId": "1439364847602110788",
+        "balance": 1743,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 5,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "457833627091468289": {
+        "userId": "457833627091468289",
+        "guildId": "1439364847602110788",
+        "balance": 1943,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "chatsCompleted": 1,
+        "totalChatTime": 12,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1070986547610001488": {
+        "userId": "1070986547610001488",
+        "guildId": "1439364847602110788",
+        "balance": 4543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 5,
+        "purchasedItems": [],
+        "chatsCompleted": 1,
+        "totalChatTime": 56,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1054917375008460881": {
+        "userId": "1054917375008460881",
+        "guildId": "1439364847602110788",
+        "balance": 2143,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 9,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      }
+    },
+    "1302640690005541005": {
+      "921697943516508201": {
+        "userId": "921697943516508201",
+        "guildId": "1302640690005541005",
+        "balance": 103810,
+        "boost": 10,
+        "inventory": [],
+        "messageCount": 88,
+        "purchasedItems": [
+          "boost_10x"
+        ],
+        "afkStartTime": 1763411289202,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "861305006082752522": {
+        "userId": "861305006082752522",
+        "guildId": "1302640690005541005",
+        "balance": 2443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 12,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1370412009669263400": {
+        "userId": "1370412009669263400",
+        "guildId": "1302640690005541005",
+        "balance": 819800,
+        "boost": 100,
+        "inventory": [],
+        "messageCount": 153,
+        "purchasedItems": [
+          "boost_10x",
+          "boost_100x",
+          "boost_1.5x",
+          "fent"
+        ],
+        "interests": [
+          "cooking",
+          "anime",
+          "jerking"
+        ],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1007155000939659344": {
+        "userId": "1007155000939659344",
+        "guildId": "1302640690005541005",
+        "balance": 1943,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 7,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1340612033191739412": {
+        "userId": "1340612033191739412",
+        "guildId": "1302640690005541005",
+        "balance": 1943,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 7,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1394851506209030327": {
+        "userId": "1394851506209030327",
+        "guildId": "1302640690005541005",
+        "balance": 7093,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 137,
+        "purchasedItems": [],
+        "investmentBonds": [
+          {
+            "id": "bond_1763405323522_j8wtcowr7",
+            "amount": 6000,
+            "startTime": 1763405323522,
+            "duration": 43200000,
+            "returnRate": 1.3
+          }
+        ],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1152840550370770984": {
+        "userId": "1152840550370770984",
+        "guildId": "1302640690005541005",
+        "balance": 8243,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 70,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "891385436029714502": {
+        "userId": "891385436029714502",
+        "guildId": "1302640690005541005",
+        "balance": 3243,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 20,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1371410489485037678": {
+        "userId": "1371410489485037678",
+        "guildId": "1302640690005541005",
+        "balance": 25543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 31,
+        "purchasedItems": [],
+        "lastWeekly": 1763398840931,
+        "lastDaily": 1763398854408,
+        "dailyStreak": 1,
+        "lastStreakClaim": 1763398854408,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1359881942077673534": {
+        "userId": "1359881942077673534",
+        "guildId": "1302640690005541005",
+        "balance": 51486,
+        "boost": 2,
+        "inventory": [],
+        "messageCount": 15,
+        "purchasedItems": [
+          "boost_2x"
+        ],
+        "lastDaily": 1763398281461,
+        "dailyStreak": 1,
+        "lastStreakClaim": 1763398281461,
+        "lastWeekly": 1763398841213,
+        "afkStartTime": 1763405935221,
+        "lastWork": 1763405334862,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "927982354323087411": {
+        "userId": "927982354323087411",
+        "guildId": "1302640690005541005",
+        "balance": 2443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 12,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1367576658005196840": {
+        "userId": "1367576658005196840",
+        "guildId": "1302640690005541005",
+        "balance": 7443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 62,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "708295148085444609": {
+        "userId": "708295148085444609",
+        "guildId": "1302640690005541005",
+        "balance": 2343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 11,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1123380161195282493": {
+        "userId": "1123380161195282493",
+        "guildId": "1302640690005541005",
+        "balance": 8043,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 68,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "971922036567969812": {
+        "userId": "971922036567969812",
+        "guildId": "1302640690005541005",
+        "balance": 34325,
+        "boost": 10,
+        "inventory": [],
+        "messageCount": 150,
+        "purchasedItems": [
+          "boost_10x"
+        ],
+        "investmentBonds": [
+          {
+            "id": "bond_1763401204441_c8kyi2eik",
+            "amount": 5000,
+            "startTime": 1763401204441,
+            "duration": 3600000,
+            "returnRate": 1.05
+          },
+          {
+            "id": "bond_1763401454459_v70o5sxc2",
+            "amount": 115000,
+            "startTime": 1763401454459,
+            "duration": 86400000,
+            "returnRate": 1.5
+          }
+        ],
+        "lastWeekly": 1763401224312,
+        "lastDaily": 1763401232090,
+        "dailyStreak": 1,
+        "lastStreakClaim": 1763401232090,
+        "lastWork": 1763401234035,
+        "afkStartTime": 1763414775459,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "687420690999017489": {
+        "userId": "687420690999017489",
+        "guildId": "1302640690005541005",
+        "balance": 10043,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 88,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1173285272402788396": {
+        "userId": "1173285272402788396",
+        "guildId": "1302640690005541005",
+        "balance": 63408,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 57,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "839048231568670721": {
+        "userId": "839048231568670721",
+        "guildId": "1302640690005541005",
+        "balance": 90800,
+        "boost": 10,
+        "inventory": [],
+        "messageCount": 240,
+        "purchasedItems": [
+          "boost_1.5x",
+          "boost_2x",
+          "boost_10x",
+          "role_1439805047750922341"
+        ],
+        "lastDaily": 1763398154687,
+        "dailyStreak": 1,
+        "lastStreakClaim": 1763398154687,
+        "lastWeekly": 1763398824213,
+        "lastWork": 1763410062951,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1135982675241488405": {
+        "userId": "1135982675241488405",
+        "guildId": "1302640690005541005",
+        "balance": 1643,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 4,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1412769318705299547": {
+        "userId": "1412769318705299547",
+        "guildId": "1302640690005541005",
+        "balance": 9243,
+        "boost": 1.5,
+        "inventory": [],
+        "messageCount": 85,
+        "purchasedItems": [
+          "boost_1.5x"
+        ],
+        "afkStartTime": 1763413850291,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1374111661987991719": {
+        "userId": "1374111661987991719",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "726307150238056490": {
+        "userId": "726307150238056490",
+        "guildId": "1302640690005541005",
+        "balance": 2543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 13,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1395051069540663347": {
+        "userId": "1395051069540663347",
+        "guildId": "1302640690005541005",
+        "balance": 4361,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 151,
+        "purchasedItems": [],
+        "lastDaily": 1763399976600,
+        "dailyStreak": 1,
+        "lastStreakClaim": 1763399976600,
+        "lastWeekly": 1763400010761,
+        "lastWork": 1763405193942,
+        "investmentBonds": [
+          {
+            "id": "bond_1763405309730_i5ojzmf40",
+            "amount": 14000,
+            "startTime": 1763405309730,
+            "duration": 21600000,
+            "returnRate": 1.15
+          }
+        ],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1379020277631025275": {
+        "userId": "1379020277631025275",
+        "guildId": "1302640690005541005",
+        "balance": 1643,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 4,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1133067405803921468": {
+        "userId": "1133067405803921468",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "721768067415408792": {
+        "userId": "721768067415408792",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1314006367417401447": {
+        "userId": "1314006367417401447",
+        "guildId": "1302640690005541005",
+        "balance": 3943,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 27,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1279956087205924966": {
+        "userId": "1279956087205924966",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1282471347322093572": {
+        "userId": "1282471347322093572",
+        "guildId": "1302640690005541005",
+        "balance": 61743,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 12,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1355743345426829402": {
+        "userId": "1355743345426829402",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1430268481940619495": {
+        "userId": "1430268481940619495",
+        "guildId": "1302640690005541005",
+        "balance": 3543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 23,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "515962384138108930": {
+        "userId": "515962384138108930",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1327290657366343780": {
+        "userId": "1327290657366343780",
+        "guildId": "1302640690005541005",
+        "balance": 1643,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 4,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "657920014816509962": {
+        "userId": "657920014816509962",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1167787326886400100": {
+        "userId": "1167787326886400100",
+        "guildId": "1302640690005541005",
+        "balance": 2743,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 15,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "683621790471159857": {
+        "userId": "683621790471159857",
+        "guildId": "1302640690005541005",
+        "balance": 6798,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1128425705454174258": {
+        "userId": "1128425705454174258",
+        "guildId": "1302640690005541005",
+        "balance": 108985,
+        "boost": 10,
+        "inventory": [],
+        "messageCount": 178,
+        "purchasedItems": [
+          "boost_10x"
+        ],
+        "lastDaily": 1763398404189,
+        "dailyStreak": 1,
+        "lastStreakClaim": 1763398404189,
+        "lastWork": 1763413347715,
+        "afkStartTime": 1763414226403,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1397063347991740486": {
+        "userId": "1397063347991740486",
+        "guildId": "1302640690005541005",
+        "balance": 4372,
+        "boost": 1,
+        "inventory": [
+          "🎁 10x Currency Boost"
+        ],
+        "messageCount": 73,
+        "purchasedItems": [
+          "boost_10x"
+        ],
+        "lastWeekly": 1763398835025,
+        "lastDaily": 1763398840194,
+        "dailyStreak": 1,
+        "lastStreakClaim": 1763398840194,
+        "lastWork": 1763399367776,
+        "investmentBonds": [
+          {
+            "id": "bond_1763401339854_dofywatq8",
+            "amount": 9000,
+            "startTime": 1763401339854,
+            "duration": 3600000,
+            "returnRate": 1.05
+          }
+        ],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "836341968409722951": {
+        "userId": "836341968409722951",
+        "guildId": "1302640690005541005",
+        "balance": 2243,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 10,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1125370240268771328": {
+        "userId": "1125370240268771328",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1070986547610001488": {
+        "userId": "1070986547610001488",
+        "guildId": "1302640690005541005",
+        "balance": 6691,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 47,
+        "purchasedItems": [],
+        "lastWork": 1763399435377,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1227329390187122808": {
+        "userId": "1227329390187122808",
+        "guildId": "1302640690005541005",
+        "balance": 254300,
+        "boost": 100,
+        "inventory": [],
+        "messageCount": 19,
+        "purchasedItems": [
+          "boost_100x"
+        ],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1222282862741688502": {
+        "userId": "1222282862741688502",
+        "guildId": "1302640690005541005",
+        "balance": 136793,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 117,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1,
+        "afkStartTime": 1763426896449
+      },
+      "1134904532434960554": {
+        "userId": "1134904532434960554",
+        "guildId": "1302640690005541005",
+        "balance": 1543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 3,
+        "afkStartTime": 1763399022682,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1440020950308491264": {
+        "userId": "1440020950308491264",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "915947629794447420": {
+        "userId": "915947629794447420",
+        "guildId": "1302640690005541005",
+        "balance": 1843,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 6,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "862769182683824180": {
+        "userId": "862769182683824180",
+        "guildId": "1302640690005541005",
+        "balance": 2243,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 10,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1019225592064901121": {
+        "userId": "1019225592064901121",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1268579454930653214": {
+        "userId": "1268579454930653214",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1272568265193033895": {
+        "userId": "1272568265193033895",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1428451772581810228": {
+        "userId": "1428451772581810228",
+        "guildId": "1302640690005541005",
+        "balance": 1633,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 0,
+        "purchasedItems": [],
+        "lastWork": 1763399390292,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1015035782144196670": {
+        "userId": "1015035782144196670",
+        "guildId": "1302640690005541005",
+        "balance": 1716,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 3,
+        "purchasedItems": [],
+        "lastWork": 1763399425582,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1434339588033220699": {
+        "userId": "1434339588033220699",
+        "guildId": "1302640690005541005",
+        "balance": 249752,
+        "boost": 10,
+        "inventory": [],
+        "messageCount": 200,
+        "purchasedItems": [
+          "boost_10x"
+        ],
+        "lastWeekly": 1763401223621,
+        "lastDaily": 1763401227581,
+        "dailyStreak": 1,
+        "lastStreakClaim": 1763401227581,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1208444877751193663": {
+        "userId": "1208444877751193663",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "810299318523002912": {
+        "userId": "810299318523002912",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1285964781450432669": {
+        "userId": "1285964781450432669",
+        "guildId": "1302640690005541005",
+        "balance": 8286,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 31,
+        "purchasedItems": [
+          "boost_1.5x"
+        ],
+        "lastWork": 1763414260096,
+        "lastDaily": 1763414264092,
+        "dailyStreak": 1,
+        "lastStreakClaim": 1763414264092,
+        "lastWeekly": 1763414267689,
+        "afkStartTime": 1763414328681,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1305385499166511185": {
+        "userId": "1305385499166511185",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1420921229505855498": {
+        "userId": "1420921229505855498",
+        "guildId": "1302640690005541005",
+        "balance": 11243,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 100,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "920024312596033536": {
+        "userId": "920024312596033536",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1154045247848980531": {
+        "userId": "1154045247848980531",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "afkStartTime": 1763401374200,
+        "purchasedItems": [],
+        "lastDaily": 1763401211424,
+        "dailyStreak": 1,
+        "lastStreakClaim": 1763401211424,
+        "lastWeekly": 1763401216854,
+        "lastWork": 1763401223668,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1320487346839228486": {
+        "userId": "1320487346839228486",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "880184374522437683": {
+        "userId": "880184374522437683",
+        "guildId": "1302640690005541005",
+        "balance": 1643,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 19,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1391845903475933204": {
+        "userId": "1391845903475933204",
+        "guildId": "1302640690005541005",
+        "balance": 1243,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 0,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "948172744552497173": {
+        "userId": "948172744552497173",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1089053313787502685": {
+        "userId": "1089053313787502685",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1352441805815419021": {
+        "userId": "1352441805815419021",
+        "guildId": "1302640690005541005",
+        "balance": 1543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 11,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1387706975218962532": {
+        "userId": "1387706975218962532",
+        "guildId": "1302640690005541005",
+        "balance": 1543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 3,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "688528321939636353": {
+        "userId": "688528321939636353",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "afkStartTime": 1763401092091,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "911747674405994516": {
+        "userId": "911747674405994516",
+        "guildId": "1302640690005541005",
+        "balance": 6800,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 6,
+        "purchasedItems": [],
+        "lastWeekly": 1763401242368,
+        "lastWork": 1763401247288,
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "799692913935908874": {
+        "userId": "799692913935908874",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "885903071413141546": {
+        "userId": "885903071413141546",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "922213343173935174": {
+        "userId": "922213343173935174",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "556702972248195075": {
+        "userId": "556702972248195075",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1288175563605020764": {
+        "userId": "1288175563605020764",
+        "guildId": "1302640690005541005",
+        "balance": 1843,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 6,
+        "afkStartTime": 1763401419800,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "853348865649278997": {
+        "userId": "853348865649278997",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "afkStartTime": 1763400968510,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "830099395243933717": {
+        "userId": "830099395243933717",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1111999626921390100": {
+        "userId": "1111999626921390100",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "afkStartTime": 1763400925345,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1407392503090642986": {
+        "userId": "1407392503090642986",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "544637375259607041": {
+        "userId": "544637375259607041",
+        "guildId": "1302640690005541005",
+        "balance": 42340,
+        "boost": 10,
+        "inventory": [],
+        "messageCount": 23,
+        "afkStartTime": 1763409814667,
+        "purchasedItems": [
+          "boost_1.5x",
+          "boost_10x"
+        ],
+        "lastWeekly": 1763401239642,
+        "lastWork": 1763409808631,
+        "investmentBonds": [
+          {
+            "id": "bond_1763401411923_42rsugqmq",
+            "amount": 2300,
+            "startTime": 1763401411923,
+            "duration": 86400000,
+            "returnRate": 1.5
+          }
+        ],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1344361128901214322": {
+        "userId": "1344361128901214322",
+        "guildId": "1302640690005541005",
+        "balance": 6943,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 57,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1261383505049292800": {
+        "userId": "1261383505049292800",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 35,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "633679878906052628": {
+        "userId": "633679878906052628",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "895014157647228938": {
+        "userId": "895014157647228938",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "afkStartTime": 1763401005439,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1438585620846084189": {
+        "userId": "1438585620846084189",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1015132076179197992": {
+        "userId": "1015132076179197992",
+        "guildId": "1302640690005541005",
+        "balance": 1243,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 30,
+        "purchasedItems": [],
+        "investmentBonds": [
+          {
+            "id": "bond_1763401476762_r6grun36r",
+            "amount": 3000,
+            "startTime": 1763401476762,
+            "duration": 86400000,
+            "returnRate": 1.5
+          }
+        ],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1343097008239411201": {
+        "userId": "1343097008239411201",
+        "guildId": "1302640690005541005",
+        "balance": 1543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 3,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "760214329882050661": {
+        "userId": "760214329882050661",
+        "guildId": "1302640690005541005",
+        "balance": 8598,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 51,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1,
+        "afkStartTime": 1763429110221
+      },
+      "1103714135889424416": {
+        "userId": "1103714135889424416",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "afkStartTime": 1763401085212,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "448769431980736523": {
+        "userId": "448769431980736523",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1412401999936487424": {
+        "userId": "1412401999936487424",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "afkStartTime": 1763401091389,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1302766049770606749": {
+        "userId": "1302766049770606749",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "915996586176290826": {
+        "userId": "915996586176290826",
+        "guildId": "1302640690005541005",
+        "balance": 2249,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 16,
+        "purchasedItems": [],
+        "lastWork": 1763401339507,
+        "investmentBonds": [
+          {
+            "id": "bond_1763401460962_vy6fvj2ki",
+            "amount": 1900,
+            "startTime": 1763401460962,
+            "duration": 3600000,
+            "returnRate": 1.05
+          }
+        ],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "866482929566482442": {
+        "userId": "866482929566482442",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 5,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1346651669341016125": {
+        "userId": "1346651669341016125",
+        "guildId": "1302640690005541005",
+        "balance": 1643,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 4,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1067139753285255209": {
+        "userId": "1067139753285255209",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1133180845163827433": {
+        "userId": "1133180845163827433",
+        "guildId": "1302640690005541005",
+        "balance": 10743,
+        "boost": 1,
+        "inventory": [
+          "token_nickname"
+        ],
+        "messageCount": 205,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "816799984137273384": {
+        "userId": "816799984137273384",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1006626849624969366": {
+        "userId": "1006626849624969366",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1437623548054212628": {
+        "userId": "1437623548054212628",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1090378807342542848": {
+        "userId": "1090378807342542848",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1169950502302273591": {
+        "userId": "1169950502302273591",
+        "guildId": "1302640690005541005",
+        "balance": 1643,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 4,
+        "afkStartTime": 1763405901304,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1033983256456073267": {
+        "userId": "1033983256456073267",
+        "guildId": "1302640690005541005",
+        "balance": 1843,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 6,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1054917375008460881": {
+        "userId": "1054917375008460881",
+        "guildId": "1302640690005541005",
+        "balance": 13708,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 89,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1,
+        "afkStartTime": 1763422332712
+      },
+      "1064568968238596128": {
+        "userId": "1064568968238596128",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "457833627091468289": {
+        "userId": "457833627091468289",
+        "guildId": "1302640690005541005",
+        "balance": 1643,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 4,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1135835013359861821": {
+        "userId": "1135835013359861821",
+        "guildId": "1302640690005541005",
+        "balance": 1643,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 4,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1387595368166064354": {
+        "userId": "1387595368166064354",
+        "guildId": "1302640690005541005",
+        "balance": 1643,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 4,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1432857900556095559": {
+        "userId": "1432857900556095559",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1314600086369599562": {
+        "userId": "1314600086369599562",
+        "guildId": "1302640690005541005",
+        "balance": 2543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 23,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1212713146494619735": {
+        "userId": "1212713146494619735",
+        "guildId": "1302640690005541005",
+        "balance": 2043,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 8,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "997546198309285990": {
+        "userId": "997546198309285990",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "847458366787289099": {
+        "userId": "847458366787289099",
+        "guildId": "1302640690005541005",
+        "balance": 5343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 41,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "862822517781037076": {
+        "userId": "862822517781037076",
+        "guildId": "1302640690005541005",
+        "balance": 9143,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 79,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "737698422223536148": {
+        "userId": "737698422223536148",
+        "guildId": "1302640690005541005",
+        "balance": 2343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 11,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1238543470277169166": {
+        "userId": "1238543470277169166",
+        "guildId": "1302640690005541005",
+        "balance": 11743,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 105,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "901031482380943361": {
+        "userId": "901031482380943361",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "710930376679227404": {
+        "userId": "710930376679227404",
+        "guildId": "1302640690005541005",
+        "balance": 4143,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 29,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1339311223363211325": {
+        "userId": "1339311223363211325",
+        "guildId": "1302640690005541005",
+        "balance": 4243,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 30,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "981425328763338752": {
+        "userId": "981425328763338752",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1431431704278728747": {
+        "userId": "1431431704278728747",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1342052045770854401": {
+        "userId": "1342052045770854401",
+        "guildId": "1302640690005541005",
+        "balance": 3343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 21,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "814645644085297192": {
+        "userId": "814645644085297192",
+        "guildId": "1302640690005541005",
+        "balance": 2143,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 9,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "576174559057936404": {
+        "userId": "576174559057936404",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "787803722893230100": {
+        "userId": "787803722893230100",
+        "guildId": "1302640690005541005",
+        "balance": 1843,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 6,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "709685915093565462": {
+        "userId": "709685915093565462",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "774353787787280385": {
+        "userId": "774353787787280385",
+        "guildId": "1302640690005541005",
+        "balance": 2443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 12,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "854102062136819732": {
+        "userId": "854102062136819732",
+        "guildId": "1302640690005541005",
+        "balance": 3543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 23,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1276136011067429054": {
+        "userId": "1276136011067429054",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1283098664834961469": {
+        "userId": "1283098664834961469",
+        "guildId": "1302640690005541005",
+        "balance": 1543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 3,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "788386915098689537": {
+        "userId": "788386915098689537",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1326266812123578392": {
+        "userId": "1326266812123578392",
+        "guildId": "1302640690005541005",
+        "balance": 2043,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 8,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "995825759841161216": {
+        "userId": "995825759841161216",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1436460093792190655": {
+        "userId": "1436460093792190655",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "997888068403089540": {
+        "userId": "997888068403089540",
+        "guildId": "1302640690005541005",
+        "balance": 1743,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 5,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1431836210732470382": {
+        "userId": "1431836210732470382",
+        "guildId": "1302640690005541005",
+        "balance": 65121,
+        "boost": 10,
+        "inventory": [],
+        "messageCount": 17,
+        "purchasedItems": [
+          "boost_10x",
+          "role_1439805047750922341"
+        ],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1436977072453976135": {
+        "userId": "1436977072453976135",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1252121412601249812": {
+        "userId": "1252121412601249812",
+        "guildId": "1302640690005541005",
+        "balance": 2543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 13,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "993577316334719046": {
+        "userId": "993577316334719046",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "730464972437454868": {
+        "userId": "730464972437454868",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1281200698213793846": {
+        "userId": "1281200698213793846",
+        "guildId": "1302640690005541005",
+        "balance": 1643,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 4,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1168709888667557969": {
+        "userId": "1168709888667557969",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1289646283073781886": {
+        "userId": "1289646283073781886",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "965340668430008341": {
+        "userId": "965340668430008341",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "851978726723158023": {
+        "userId": "851978726723158023",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1047536332999766045": {
+        "userId": "1047536332999766045",
+        "guildId": "1302640690005541005",
+        "balance": 3443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 22,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1229245627179864107": {
+        "userId": "1229245627179864107",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1277358634158002312": {
+        "userId": "1277358634158002312",
+        "guildId": "1302640690005541005",
+        "balance": 2143,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 9,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "893239941449011282": {
+        "userId": "893239941449011282",
+        "guildId": "1302640690005541005",
+        "balance": 1543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 3,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1171920387832021102": {
+        "userId": "1171920387832021102",
+        "guildId": "1302640690005541005",
+        "balance": 1543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 3,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1295972734156935171": {
+        "userId": "1295972734156935171",
+        "guildId": "1302640690005541005",
+        "balance": 1543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 3,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1337085719025549362": {
+        "userId": "1337085719025549362",
+        "guildId": "1302640690005541005",
+        "balance": 18640,
+        "boost": 10,
+        "inventory": [],
+        "messageCount": 25,
+        "purchasedItems": [
+          "boost_10x"
+        ],
+        "miningLevel": 1,
+        "activityStreak": 1,
+        "afkStartTime": 1763425718036
+      },
+      "1231767663815037011": {
+        "userId": "1231767663815037011",
+        "guildId": "1302640690005541005",
+        "balance": 1543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 3,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "659521811712704514": {
+        "userId": "659521811712704514",
+        "guildId": "1302640690005541005",
+        "balance": 27933,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 49,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "994372347505152102": {
+        "userId": "994372347505152102",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1210983013912158308": {
+        "userId": "1210983013912158308",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "337323154856738819": {
+        "userId": "337323154856738819",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "965302028572180551": {
+        "userId": "965302028572180551",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "851237560562089994": {
+        "userId": "851237560562089994",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "378302819226091540": {
+        "userId": "378302819226091540",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1421433982796562563": {
+        "userId": "1421433982796562563",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "839129032129511446": {
+        "userId": "839129032129511446",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1439132884731695144": {
+        "userId": "1439132884731695144",
+        "guildId": "1302640690005541005",
+        "balance": 4343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 31,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1210710706874220610": {
+        "userId": "1210710706874220610",
+        "guildId": "1302640690005541005",
+        "balance": 2243,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 10,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1361170710017474620": {
+        "userId": "1361170710017474620",
+        "guildId": "1302640690005541005",
+        "balance": 1943,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 7,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1376028957085798521": {
+        "userId": "1376028957085798521",
+        "guildId": "1302640690005541005",
+        "balance": 1543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 3,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1245911609092735017": {
+        "userId": "1245911609092735017",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1322071833104744572": {
+        "userId": "1322071833104744572",
+        "guildId": "1302640690005541005",
+        "balance": 1543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 3,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "861745849847382076": {
+        "userId": "861745849847382076",
+        "guildId": "1302640690005541005",
+        "balance": 1543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 3,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "713210929411784826": {
+        "userId": "713210929411784826",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1331515921340043306": {
+        "userId": "1331515921340043306",
+        "guildId": "1302640690005541005",
+        "balance": 1543,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 3,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "401199002647003157": {
+        "userId": "401199002647003157",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1295479197015478435": {
+        "userId": "1295479197015478435",
+        "guildId": "1302640690005541005",
+        "balance": 3743,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 25,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1222267342566719698": {
+        "userId": "1222267342566719698",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "665962168642043914": {
+        "userId": "665962168642043914",
+        "guildId": "1302640690005541005",
+        "balance": 1443,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1252792772575101052": {
+        "userId": "1252792772575101052",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1327133046721478686": {
+        "userId": "1327133046721478686",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1429970555762901033": {
+        "userId": "1429970555762901033",
+        "guildId": "1302640690005541005",
+        "balance": 1343,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1373756537432182796": {
+        "userId": "1373756537432182796",
+        "guildId": "1302640690005541005",
+        "balance": 1843,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 6,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "269628987829911552": {
+        "userId": "269628987829911552",
+        "guildId": "1302640690005541005",
+        "balance": 1143,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1217294311880654949": {
+        "userId": "1217294311880654949",
+        "guildId": "1302640690005541005",
+        "balance": 844,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "927755322309894164": {
+        "userId": "927755322309894164",
+        "guildId": "1302640690005541005",
+        "balance": 640,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "824490759646478376": {
+        "userId": "824490759646478376",
+        "guildId": "1302640690005541005",
+        "balance": 553,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1208541780845535283": {
+        "userId": "1208541780845535283",
+        "guildId": "1302640690005541005",
+        "balance": 1252,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 8,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "834488330853941328": {
+        "userId": "834488330853941328",
+        "guildId": "1302640690005541005",
+        "balance": 599,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "afkStartTime": 1763428776971,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1249442869576466444": {
+        "userId": "1249442869576466444",
+        "guildId": "1302640690005541005",
+        "balance": 571,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 2,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "526855360212893697": {
+        "userId": "526855360212893697",
+        "guildId": "1302640690005541005",
+        "balance": 324,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 0,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1017493220889993328": {
+        "userId": "1017493220889993328",
+        "guildId": "1302640690005541005",
+        "balance": 869,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 6,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      },
+      "1003672035530113035": {
+        "userId": "1003672035530113035",
+        "guildId": "1302640690005541005",
+        "balance": 218,
+        "boost": 1,
+        "inventory": [],
+        "messageCount": 1,
+        "purchasedItems": [],
+        "miningLevel": 1,
+        "activityStreak": 1
+      }
+    }
+  },
+  "lootboxes": [
+    {
+      "id": "divine_1763397415133",
+      "guildId": "1302640690005541005",
+      "name": "Divine",
+      "price": 1000000,
+      "items": [
+        {
+          "name": "Custom role",
+          "chance": 33.3
+        },
+        {
+          "name": "Auto responder",
+          "chance": 33.3
+        },
+        {
+          "name": "Reaction on ping",
+          "chance": 33.3
+        },
+        {
+          "name": "custom stage channel",
+          "chance": 0.1
+        }
+      ]
+    },
+    {
+      "id": "prismatic_1763397601748",
+      "guildId": "1302640690005541005",
+      "name": "Prismatic",
+      "price": 10000000,
+      "items": [
+        {
+          "name": "Custom gradient role",
+          "chance": 33.3
+        },
+        {
+          "name": "custom giveable role",
+          "chance": 33.3
+        },
+        {
+          "name": "Change server pfp for 5 minutes",
+          "chance": 33.3
+        },
+        {
+          "name": "admin",
+          "chance": 0.1
+        }
+      ]
+    },
+    {
+      "id": "transcendent_1763397703323",
+      "guildId": "1302640690005541005",
+      "name": "Transcendent",
+      "price": 100000000,
+      "items": [
+        {
+          "name": "custom channel",
+          "chance": 33.3
+        },
+        {
+          "name": "Nitro",
+          "chance": 33.3
+        },
+        {
+          "name": "Promotion",
+          "chance": 33.3
+        },
+        {
+          "name": "server ownership",
+          "chance": 0.001
+        }
+      ]
+    }
+  ],
+  "customShopItems": [
+    {
+      "id": "vip_role",
+      "guildId": "1439364847602110788",
+      "name": "VIP role",
+      "price": 15000,
+      "emoji": "🌟",
+      "multiPurchase": false
+    },
+    {
+      "id": "nitro_10$",
+      "guildId": "1302640690005541005",
+      "name": "Nitro 10$",
+      "price": 50000000,
+      "emoji": "🎁",
+      "multiPurchase": false
+    },
+    {
+      "id": "meth",
+      "guildId": "1302640690005541005",
+      "name": "Meth",
+      "price": 15000000,
+      "emoji": "🎊",
+      "multiPurchase": false
+    },
+    {
+      "id": "fent",
+      "guildId": "1302640690005541005",
+      "name": "Fent",
+      "price": 3000000,
+      "emoji": "🎀",
+      "multiPurchase": false
+    }
+  ],
+  "managers": {
+    "1302640690005541005": [
+      "1031013854601302186"
+    ]
+  },
+  "bannedUsers": {
+    "1302640690005541005": []
+  },
+  "defaultItemOverrides": {},
+  "roleShopItems": [
+    {
+      "id": "role_1375255142835687496",
+      "guildId": "1302640690005541005",
+      "roleId": "1375255142835687496",
+      "roleName": "trial mod",
+      "price": 8000000
+    },
+    {
+      "id": "role_1365684523135799359",
+      "guildId": "1302640690005541005",
+      "roleId": "1365684523135799359",
+      "roleName": "coolest niggas",
+      "price": 15000
+    },
+    {
+      "id": "role_1303774246710935643",
+      "guildId": "1302640690005541005",
+      "roleId": "1303774246710935643",
+      "roleName": "Queen",
+      "price": 50000
+    },
+    {
+      "id": "role_1329531201836421272",
+      "guildId": "1302640690005541005",
+      "roleId": "1329531201836421272",
+      "roleName": "true queen",
+      "price": 100000
+    },
+    {
+      "id": "role_1439804357288923290",
+      "guildId": "1302640690005541005",
+      "roleId": "1439804357288923290",
+      "roleName": "Yapzillionare",
+      "price": 2000000
+    },
+    {
+      "id": "role_1439804314343309333",
+      "guildId": "1302640690005541005",
+      "roleId": "1439804314343309333",
+      "roleName": "Jeffery Yapstein",
+      "price": 1800000
+    },
+    {
+      "id": "role_1439805214403072186",
+      "guildId": "1302640690005541005",
+      "roleId": "1439805214403072186",
+      "roleName": "Do not redeem it",
+      "price": 1500000
+    },
+    {
+      "id": "role_1439805478111678634",
+      "guildId": "1302640690005541005",
+      "roleId": "1439805478111678634",
+      "roleName": "67",
+      "price": 670000
+    },
+    {
+      "id": "role_1439804146097193113",
+      "guildId": "1302640690005541005",
+      "roleId": "1439804146097193113",
+      "roleName": "tuffest OAT",
+      "price": 100000
+    },
+    {
+      "id": "role_1439804101817929881",
+      "guildId": "1302640690005541005",
+      "roleId": "1439804101817929881",
+      "roleName": "rich nigga",
+      "price": 70000
+    },
+    {
+      "id": "role_1439805047750922341",
+      "guildId": "1302640690005541005",
+      "roleId": "1439805047750922341",
+      "roleName": "VIP",
+      "price": 15000
+    },
+    {
+      "id": "role_1415040765968777347",
+      "guildId": "1302640690005541005",
+      "roleId": "1415040765968777347",
+      "roleName": "Almost head of yapcord",
+      "price": 50000000
+    },
+    {
+      "id": "role_1302640690156797986",
+      "guildId": "1302640690005541005",
+      "roleId": "1302640690156797986",
+      "roleName": "admin",
+      "price": 40000000
+    }
+  ],
+  "rotatingShopItems": [],
+  "rotatingShopStock": {},
+  "coinflipEnabled": {
+    "1302640690005541005": true
+  },
+  "duelChallenges": [],
+  "tradeOffers": [],
+  "dailyQuests": {},
+  "achievements": [],
+  "serverSettings": {
+    "1302640690005541005": {
+      "guildId": "1302640690005541005",
+      "currencySystemEnabled": true,
+      "dismegleEnabled": true
+    },
+    "1439364847602110788": {
+      "guildId": "1439364847602110788",
+      "currencySystemEnabled": true,
+      "dismegleEnabled": true
+    }
+  },
+  "chatSessions": [],
+  "matchQueue": {
+    "1439364847602110788": {
+      "1v1": [],
+      "group": [],
+      "1v1voice": [],
+      "groupvoice": []
+    },
+    "1302640690005541005": {
+      "1v1": [],
+      "group": [],
+      "1v1voice": [],
+      "groupvoice": []
+    }
+  },
+  "dismeglePanels": {
+    "1439364847602110788": {
+      "channelId": "1439364848398897356",
+      "messageId": "1440088415591731262"
+    },
+    "1302640690005541005": {
+      "channelId": "1440088838541283440",
+      "messageId": "1440088993118163124"
+    }
+  },
+  "faceoffChallenges": [],
+  "rpsChallenges": [
+    {
+      "id": "1222282862741688502_1370412009669263400_1763423954924",
+      "guildId": "1302640690005541005",
+      "challengerId": "1222282862741688502",
+      "targetId": "1370412009669263400",
+      "wager": 10000,
+      "expiresAt": 1763424014924
+    },
+    {
+      "id": "1370412009669263400_1222282862741688502_1763424183939",
+      "guildId": "1302640690005541005",
+      "challengerId": "1370412009669263400",
+      "targetId": "1222282862741688502",
+      "wager": 1000,
+      "expiresAt": 1763424243939
+    }
+  ],
+  "rotatingShopConfigs": {
+    "1302640690005541005": {
+      "guildId": "1302640690005541005",
+      "enabled": true,
+      "muteTokenPrice": 5000,
+      "muteTokenDuration": 300000,
+      "nicknameTokenPrice": 3000,
+      "nicknameTokenDuration": 600000,
+      "currentTokens": [
+        "token_mute",
+        "token_nickname"
+      ],
+      "lastRestock": 1763427137343
+    }
+  },
+  "activeEffects": [
+    {
+      "id": "1302640690005541005-1208541780845535283-1763428766207",
+      "guildId": "1302640690005541005",
+      "targetUserId": "1208541780845535283",
+      "type": "nickname",
+      "appliedBy": "1431836210732470382",
+      "expiresAt": 1763429366207,
+      "originalNickname": "drugparty"
+    },
+    {
+      "id": "1302640690005541005-1394851506209030327-1763428930066",
+      "guildId": "1302640690005541005",
+      "targetUserId": "1394851506209030327",
+      "type": "nickname",
+      "appliedBy": "1133180845163827433",
+      "expiresAt": 1763429530066,
+      "originalNickname": "FestivePaws621"
+    }
+  ]
+}

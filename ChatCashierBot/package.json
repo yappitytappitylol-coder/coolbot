@@ -1,0 +1,32 @@
+{
+  "name": "discord-currency-bot",
+  "version": "1.0.0",
+  "description": "Discord bot with currency system, shop, and lootboxes",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js",
+    "db:push": "drizzle-kit push",
+    "migrate": "tsc && node dist/migrate-to-db.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "currency"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/pg": "^8.15.6",
+    "axios": "^1.13.2",
+    "discord.js": "^14.14.1",
+    "drizzle-kit": "^0.31.7",
+    "drizzle-orm": "^0.44.7",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.3"
+  }
+}
